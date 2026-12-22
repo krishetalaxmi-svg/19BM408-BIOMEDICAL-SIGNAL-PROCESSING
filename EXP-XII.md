@@ -35,8 +35,8 @@ MATLAB provides functions such as findpeaks() that help detect QRS complexes aut
 6.	Display the result.
 
 # MATLAB CODE :
-<img width="1125" height="1587" alt="image" src="https://github.com/user-attachments/assets/c38cbd2e-cbfe-418b-b200-89d9da21a379" />
-<img width="1061" height="1599" alt="image" src="https://github.com/user-attachments/assets/fbde8f89-37f9-4835-a050-afb6bbf92d43" />
+<img width="1052" height="1600" alt="image" src="https://github.com/user-attachments/assets/25c4cdd8-c03d-4f36-9546-caa6d80d0c29" />
+<img width="1090" height="1600" alt="image" src="https://github.com/user-attachments/assets/71d51122-6b7b-4dac-ba22-ca4d0dc091c0" />
 
 # OUTPUT GRAPH :
 <img width="1125" height="1507" alt="image" src="https://github.com/user-attachments/assets/ad9c8c67-1ee7-4596-9bdc-476c2c619c9b" />
