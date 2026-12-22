@@ -28,8 +28,10 @@ Where:
 	7)Stop the program
 
 # MATLAB CODE :
+<img width="1094" height="1599" alt="image" src="https://github.com/user-attachments/assets/40667b1f-d165-4ddf-9690-65fd4691403c" />
 
 # OUTPUT GRAPH :
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/ebacc6f7-fae4-4ea6-8dcb-aa28d4ffbc04" />
 
 # Result :
 Thus, the Discrete Fourier Transform of the given discrete-time signal was successfully computed and plotted using MATLAB.
